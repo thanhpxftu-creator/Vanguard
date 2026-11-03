@@ -1,0 +1,45 @@
+# Standalone stack: never combine with docker-compose.yml.
+name: vanguard-preview
+
+services:
+  preview-db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: preview
+      POSTGRES_PASSWORD: ${PREVIEW_DB_PASSWORD:?set PREVIEW_DB_PASSWORD in .env.preview}
+      POSTGRES_DB: vanguard_preview
+      TZ: Asia/Ho_Chi_Minh
+    volumes:
+      - preview-pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U preview -d vanguard_preview"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  preview-web:
+    image: vanguard-preview-web:${PREVIEW_RELEASE:-local}
+    build: ./web
+    restart: unless-stopped
+    depends_on:
+      preview-db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql://preview:${PREVIEW_DB_PASSWORD:?set PREVIEW_DB_PASSWORD in .env.preview}@preview-db:5432/vanguard_preview
+      AUTH_SECRET: ${PREVIEW_AUTH_SECRET:?set PREVIEW_AUTH_SECRET in .env.preview}
+      ADMIN_EMAIL: ${PREVIEW_ADMIN_EMAIL:?set PREVIEW_ADMIN_EMAIL in .env.preview}
+      ADMIN_PASSWORD: ${PREVIEW_ADMIN_PASSWORD:?set PREVIEW_ADMIN_PASSWORD in .env.preview}
+      COOKIE_SECURE: "false"
+    ports:
+      # Access a remote preview through an SSH tunnel; do not expose HTTP logins.
+      - "127.0.0.1:${PREVIEW_WEB_PORT:-3002}:3000"
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/login').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 30s
+
+volumes:
+  preview-pgdata:

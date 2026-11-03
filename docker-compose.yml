@@ -1,0 +1,51 @@
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-stocks}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-stocks}
+      POSTGRES_DB: ${POSTGRES_DB:-stocks}
+      TZ: Asia/Ho_Chi_Minh
+    ports:
+      - "${DB_PORT:-5433}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  # Chạy ngay khi khởi động, sau đó mỗi ngày lúc DAILY_AT (giờ VN, sau khi thị trường đóng cửa)
+  fetcher:
+    build: ./fetcher
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER:-stocks}:${POSTGRES_PASSWORD:-stocks}@db:5432/${POSTGRES_DB:-stocks}
+      DAILY_AT: ${DAILY_AT:-16:00}
+      DAYS: ${DAYS:-60}
+      INDEX_DAYS: ${INDEX_DAYS:-0}
+      WORKERS: ${WORKERS:-8}
+      SYMBOLS: ${SYMBOLS:-}
+
+  web:
+    build: ./web
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER:-stocks}:${POSTGRES_PASSWORD:-stocks}@db:5432/${POSTGRES_DB:-stocks}
+      AUTH_SECRET: ${AUTH_SECRET:?đặt AUTH_SECRET trong .env}
+      ADMIN_EMAIL: ${ADMIN_EMAIL:-}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-}
+      COOKIE_SECURE: ${COOKIE_SECURE:-false}
+    ports:
+      - "${WEB_PORT:-3001}:3000"
+
+volumes:
+  pgdata:

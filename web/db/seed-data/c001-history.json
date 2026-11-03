@@ -1,0 +1,407 @@
+{
+ "client": {
+  "id": "C001",
+  "name": "Tô Quang Hưng",
+  "broker": "ACBS",
+  "accountNo": "006C683479",
+  "accountType": "Margin",
+  "joined": "2025-09-17",
+  "currency": "VND",
+  "benchmark": "VNINDEX"
+ },
+ "sma": {
+  "id": "006C683479",
+  "name": "Vietnam Value Equity",
+  "strategy": "Value",
+  "marginAllowed": true
+ },
+ "months": [
+  {
+   "asOf": "2025-09-30",
+   "cash": 0.0,
+   "margin": 2982108730.0,
+   "aum": 6106475000.0,
+   "nav": 3124366270.0,
+   "ret": null,
+   "positions": [
+    {
+     "symbol": "HPG",
+     "marketValue": 1308975000.0
+    },
+    {
+     "symbol": "MBB",
+     "marketValue": 524000000.0
+    },
+    {
+     "symbol": "MWG",
+     "marketValue": 4273500000.0
+    }
+   ]
+  },
+  {
+   "asOf": "2025-10-31",
+   "cash": 0.0,
+   "margin": 5402481660.0,
+   "aum": 10705200000.0,
+   "nav": 5302718340.0,
+   "ret": -0.02682989806331346,
+   "positions": [
+    {
+     "symbol": "HPG",
+     "marketValue": 2563200000.0
+    },
+    {
+     "symbol": "MBB",
+     "marketValue": 2360000000.0
+    },
+    {
+     "symbol": "MWG",
+     "marketValue": 5782000000.0
+    }
+   ]
+  },
+  {
+   "asOf": "2025-11-30",
+   "cash": 0.0,
+   "margin": 5427018504.0,
+   "aum": 10466800000.0,
+   "nav": 5039781496.0,
+   "ret": -0.049585293266773814,
+   "positions": [
+    {
+     "symbol": "HPG",
+     "marketValue": 2548800000.0
+    },
+    {
+     "symbol": "MBB",
+     "marketValue": 2325000000.0
+    },
+    {
+     "symbol": "MWG",
+     "marketValue": 5593000000.0
+    }
+   ]
+  },
+  {
+   "asOf": "2025-12-31",
+   "cash": 0.0,
+   "margin": 7622203243.0,
+   "aum": 15381700000.0,
+   "nav": 7759496757.0,
+   "ret": 0.1295404699804716,
+   "positions": [
+    {
+     "symbol": "HPG",
+     "marketValue": 3168000000.0
+    },
+    {
+     "symbol": "MBB",
+     "marketValue": 3036000000.0
+    },
+    {
+     "symbol": "MWG",
+     "marketValue": 6188000000.0
+    },
+    {
+     "symbol": "TCB",
+     "marketValue": 2792000000.0
+    },
+    {
+     "symbol": "NTP",
+     "marketValue": 197700000.0
+    }
+   ]
+  },
+  {
+   "asOf": "2026-01-31",
+   "cash": 0.0,
+   "margin": 8284021067.0,
+   "aum": 19283000000.0,
+   "nav": 10998978933.0,
+   "ret": 0.07502656732045869,
+   "positions": [
+    {
+     "symbol": "HPG",
+     "marketValue": 4020000000.0
+    },
+    {
+     "symbol": "MBB",
+     "marketValue": 4624000000.0
+    },
+    {
+     "symbol": "MWG",
+     "marketValue": 6503000000.0
+    },
+    {
+     "symbol": "TCB",
+     "marketValue": 2872000000.0
+    },
+    {
+     "symbol": "NTP",
+     "marketValue": 1264000000.0
+    }
+   ]
+  },
+  {
+   "asOf": "2026-02-28",
+   "cash": 0.0,
+   "margin": 8334990928.0,
+   "aum": 19854000000.0,
+   "nav": 11519009072.0,
+   "ret": 0.047279855900056754,
+   "positions": [
+    {
+     "symbol": "HPG",
+     "marketValue": 4320000000.0
+    },
+    {
+     "symbol": "MBB",
+     "marketValue": 4845000000.0
+    },
+    {
+     "symbol": "MWG",
+     "marketValue": 6517000000.0
+    },
+    {
+     "symbol": "TCB",
+     "marketValue": 2900000000.0
+    },
+    {
+     "symbol": "NTP",
+     "marketValue": 1272000000.0
+    }
+   ]
+  },
+  {
+   "asOf": "2026-03-31",
+   "cash": 0.0,
+   "margin": 8423361811.0,
+   "aum": 17946480000.0,
+   "nav": 9523118189.0,
+   "ret": -0.17326932121718186,
+   "positions": [
+    {
+     "symbol": "HPG",
+     "marketValue": 4035000000.0
+    },
+    {
+     "symbol": "MBB",
+     "marketValue": 4496500000.0
+    },
+    {
+     "symbol": "MWG",
+     "marketValue": 5726000000.0
+    },
+    {
+     "symbol": "TCB",
+     "marketValue": 2456000000.0
+    },
+    {
+     "symbol": "NTP",
+     "marketValue": 100980000.0
+    },
+    {
+     "symbol": "PC1",
+     "marketValue": 1132000000.0
+    }
+   ]
+  },
+  {
+   "asOf": "2026-04-30",
+   "cash": 776288400.0,
+   "margin": 8478681386.0,
+   "aum": 18060588400.0,
+   "nav": 9581907014.0,
+   "ret": 0.006173274743970523,
+   "positions": [
+    {
+     "symbol": "HPG",
+     "marketValue": 4162500000.0
+    },
+    {
+     "symbol": "MBB",
+     "marketValue": 4428500000.0
+    },
+    {
+     "symbol": "MWG",
+     "marketValue": 5880000000.0
+    },
+    {
+     "symbol": "TCB",
+     "marketValue": 2708000000.0
+    },
+    {
+     "symbol": "NTP",
+     "marketValue": 105300000.0
+    }
+   ]
+  },
+  {
+   "asOf": "2026-05-31",
+   "cash": 127015000.0,
+   "margin": 7776212716.0,
+   "aum": 16046195000.0,
+   "nav": 8269982284.0,
+   "ret": -0.13691687135798372,
+   "positions": [
+    {
+     "symbol": "HPG",
+     "marketValue": 3600000000.0
+    },
+    {
+     "symbol": "MBB",
+     "marketValue": 4250000000.0
+    },
+    {
+     "symbol": "MWG",
+     "marketValue": 5341000000.0
+    },
+    {
+     "symbol": "TCB",
+     "marketValue": 2620000000.0
+    },
+    {
+     "symbol": "NTP",
+     "marketValue": 108180000.0
+    }
+   ]
+  },
+  {
+   "asOf": "2026-06-30",
+   "cash": 0.0,
+   "margin": 7709928082.0,
+   "aum": 16366040000.0,
+   "nav": 8656111918.0,
+   "ret": 0.04669050316432335,
+   "positions": [
+    {
+     "symbol": "HPG",
+     "marketValue": 3844500000.0
+    },
+    {
+     "symbol": "MBB",
+     "marketValue": 4284000000.0
+    },
+    {
+     "symbol": "MWG",
+     "marketValue": 5467000000.0
+    },
+    {
+     "symbol": "TCB",
+     "marketValue": 2680000000.0
+    },
+    {
+     "symbol": "NTP",
+     "marketValue": 90540000.0
+    }
+   ]
+  },
+  {
+   "asOf": "2026-07-31",
+   "cash": 76000000.0,
+   "margin": 8438290760.0,
+   "aum": 15492964000.0,
+   "nav": 7054673240.0,
+   "ret": -0.18500669736835074,
+   "positions": [
+    {
+     "symbol": "HPG",
+     "marketValue": 3580500000.0
+    },
+    {
+     "symbol": "MBB",
+     "marketValue": 3825000000.0
+    },
+    {
+     "symbol": "MWG",
+     "marketValue": 5592000000.0
+    },
+    {
+     "symbol": "TCB",
+     "marketValue": 2316000000.0
+    },
+    {
+     "symbol": "NTP",
+     "marketValue": 103464000.0
+    }
+   ]
+  },
+  {
+   "asOf": "2026-08-31",
+   "cash": 0.0,
+   "margin": 8429644046.0,
+   "aum": 16005216000.0,
+   "nav": 7575571954.0,
+   "ret": 0.07383739774742565,
+   "positions": [
+    {
+     "symbol": "HPG",
+     "marketValue": 3646500000.0
+    },
+    {
+     "symbol": "MBB",
+     "marketValue": 3578500000.0
+    },
+    {
+     "symbol": "MWG",
+     "marketValue": 6000000000.0
+    },
+    {
+     "symbol": "TCB",
+     "marketValue": 2672000000.0
+    },
+    {
+     "symbol": "NTP",
+     "marketValue": 108216000.0
+    }
+   ]
+  }
+ ],
+ "flows": [
+  {
+   "date": "2025-09-17",
+   "amount": 700000000,
+   "type": "Contribution"
+  },
+  {
+   "date": "2025-09-29",
+   "amount": 2500000000,
+   "type": "Contribution"
+  },
+  {
+   "date": "2025-10-02",
+   "amount": 300000000,
+   "type": "Contribution"
+  },
+  {
+   "date": "2025-10-08",
+   "amount": 1500000000,
+   "type": "Contribution"
+  },
+  {
+   "date": "2025-10-30",
+   "amount": 500000000,
+   "type": "Contribution"
+  },
+  {
+   "date": "2025-12-22",
+   "amount": 500000000,
+   "type": "Contribution"
+  },
+  {
+   "date": "2025-12-23",
+   "amount": 1000000000,
+   "type": "Contribution"
+  },
+  {
+   "date": "2025-12-24",
+   "amount": 500000000,
+   "type": "Contribution"
+  },
+  {
+   "date": "2026-01-05",
+   "amount": 2500000000,
+   "type": "Contribution"
+  }
+ ]
+}
