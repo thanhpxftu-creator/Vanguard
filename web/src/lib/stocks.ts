@@ -45,8 +45,8 @@ type FundRow = {
   total_equity: number | null;
 };
 
-const CAGR_BASE = "2023A";
-const CAGR_END = "2026F";
+const CAGR_BASE = "2024A";
+const CAGR_END = "2027F";
 const CAGR_YEARS = 3;
 
 function cagr(from: number | null, to: number | null): number | null {
